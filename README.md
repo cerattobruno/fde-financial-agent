@@ -13,8 +13,8 @@ Pre-Entrega 2: motor de clasificación y respuesta sugerida para consultas de un
 git clone <url-del-repositorio>
 cd fde-financial-agent
 
-python -m venv .venv
-source .venv/bin/activate   # Windows: .venv\Scripts\activate
+python -m venv .venv          # macOS: python3 -m venv .venv
+source .venv/bin/activate     
 
 pip install -r requirements.txt
 
@@ -36,7 +36,7 @@ Ejemplo con Groq:
 ```env
 LLM_PROVIDER=groq
 LLM_API_KEY=tu_api_key_aqui
-LLM_MODEL=llama-3.3-70b-versatile
+LLM_MODEL=openai/gpt-oss-120b
 ```
 
 ## Ejecución
